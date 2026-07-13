@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/Canner/WrenAI/compare/wren-semantic-core-v0.2.0...wren-semantic-core-v0.2.1) (2026-07-13)
+
+
+### Bug Fixes
+
+* **core:** address Rust 1.97 Clippy warnings ([#2479](https://github.com/Canner/WrenAI/issues/2479)) ([f0270c1](https://github.com/Canner/WrenAI/commit/f0270c19e46630fb9e9b901f8107ade6f4f04105))
+
 ## [0.2.0](https://github.com/Canner/WrenAI/compare/wren-semantic-core-v0.1.0...wren-semantic-core-v0.2.0) (2026-07-10)
 
 
